@@ -3,3 +3,6 @@ langchain-google-genai
 python-dotenv
 langchain-groq
 streamlit
+langchain-mistralai 
+langchain-cohere
+langchain-openai
