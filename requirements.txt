@@ -6,3 +6,4 @@ streamlit
 langchain-mistralai 
 langchain-cohere
 langchain-openai
+langchain-ollama
